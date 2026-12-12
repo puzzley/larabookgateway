@@ -26,6 +26,8 @@ class Enum
     const PAYPAL     = 'PAYPAL';
     const ZIBAL      = 'ZIBAL';
     const DORNAPAL   = 'DORNAPAL';
+    const SNAPPPAY   = 'SNAPPPAY';
+    const TOROBPAY   = 'TOROBPAY';
 
 	/**
 	 * Status code for status field in poolport_transactions table
